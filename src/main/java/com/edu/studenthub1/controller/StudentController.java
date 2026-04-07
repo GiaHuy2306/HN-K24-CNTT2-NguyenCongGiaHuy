@@ -32,7 +32,7 @@ public class StudentController {
             System.out.println("Search : " + search);
             model.addAttribute("students", studentService.filterStudentByName(search));
         } else if (faculty != null) {
-            System.out.println("Falcuty : " + faculty);
+            System.out.println("Faculty : " + faculty);
             model.addAttribute("students", studentService.filterStudentByFaculty(faculty));
         } else {
             model.addAttribute("students", studentService.getStudents());
